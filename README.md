@@ -108,7 +108,7 @@ unless you want to contribute back to the upstream project.
 
 1. CSS is missing! That means two things:
     * Either that you have wrongly set up the CSS URL in your templates, or
-    * your static generator has a configuration option that needs to be explicitly
+    * your static generator has a configuration option (`_config.yml`) that needs to be explicitly
     set in order to serve static assets under a relative URL.
 
 [ci]: https://about.gitlab.com/gitlab-ci/
